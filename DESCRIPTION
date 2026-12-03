@@ -1,0 +1,13 @@
+Package: PlayerDataTrackerForR
+Title: Minecraft Player Data Tracker & Reader
+Version: 1.0.0.0
+Author: Rohan Farooqui
+Maintainer: Rohan Farooqui <rafarooqui@usf.edu>
+Description:Reads from a .txt file (formatted as a table with `String, Number, Number` in each row) using the `loadPlayerData` function, to be used alongside https://github.com/AViewFromTheTop/MinecraftPlayerDataTrackerForR/tree/mod.
+Depends: R (>= 3.1.2)
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+URL: https://github.com/AViewFromTheTop/MinecraftPlayerDataTrackerForR/tree/r-package
+Config/roxygen2/version: 8.1.2.9000
+LazyData: true

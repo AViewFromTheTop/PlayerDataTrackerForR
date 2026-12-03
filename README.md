@@ -1,6 +1,6 @@
 <div align="center">
 
-# Player Data Tracker For R
+# Minecraft Player Data Tracker & Reader
 
 </div>
 

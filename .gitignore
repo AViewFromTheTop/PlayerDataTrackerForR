@@ -55,3 +55,4 @@ replay_*.log
 
 # Git
 /FrozenLib/
+.Rproj.user
