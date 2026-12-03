@@ -1,6 +1,6 @@
 Package: PlayerDataTrackerForR
 Title: Minecraft Player Data Tracker & Reader
-Version: 1.0.0.0
+Version: 1.0.0.1
 Author: Rohan Farooqui
 Maintainer: Rohan Farooqui <rafarooqui@usf.edu>
 Description:Reads from a .txt file (formatted as a table with `String, Number, Number` in each row) using the `loadPlayerData` function, to be used alongside https://github.com/AViewFromTheTop/MinecraftPlayerDataTrackerForR/tree/mod.
