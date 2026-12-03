@@ -13,5 +13,5 @@ meltPlayerData(playerData)
 This function converts Player data into a format that contains the length of time played instead of join and leave times.
 }
 \examples{
-meltPlayerdata(ExamplePlayerData)
+meltPlayerData(ExamplePlayerData)
 }

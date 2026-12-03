@@ -3,7 +3,7 @@
 #' This function converts Player data into a format that contains the length of time played instead of join and leave times.
 #' @param playerData The player data to melt.
 #' @examples
-#' meltPlayerdata(ExamplePlayerData)
+#' meltPlayerData(ExamplePlayerData)
 #' @export
 
 meltPlayerData <- function(playerData) {
